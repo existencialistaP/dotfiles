@@ -1,0 +1,9 @@
+package bass
+theme cor
+theme default
+theme l
+theme pie
+theme rider
+theme simple
+theme simple-ass-prompt
+theme ultrafish

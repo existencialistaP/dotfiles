@@ -1,0 +1,73 @@
+{
+  "dark": {
+    "name": "Rose Pine Custom",
+    "primary": "#c4a7e7",
+    "primaryText": "#191724",
+    "primaryContainer": "#c4a7e7",
+    "secondary": "#f6c177",
+    "surface": "#1f1d2e",
+    "surfaceText": "#e0def4",
+    "surfaceVariant": "#26233a",
+    "surfaceVariantText": "#e0def4",
+    "surfaceTint": "#c4a7e7",
+    "background": "#191724",
+    "backgroundText": "#e0def4",
+    "outline": "#9ccfd8",
+    "surfaceContainer": "#1f1d2e",
+    "surfaceContainerHigh": "#26233a",
+    "surfaceContainerHighest": "#26233a",
+    "error": "#eb6f92",
+    "warning": "#f6c177",
+    "info": "#9ccfd8",
+    "matugen_type": "scheme-expressive",
+    "card": {
+      "bg": "#1f1d2e",
+      "fg": "#e0def4",
+      "shade": "#1f1d2e"
+    },
+    "headerbar": {
+      "bg": "#191724",
+      "fg": "#e0def4",
+      "backdrop": "#191724",
+      "shade": "#191724"
+    },
+    "popover": {
+      "bg": "#26233a",
+      "fg": "#e0def4"
+    },
+    "sidebar": {
+      "bg": "#26233a",
+      "fg": "#e0def4",
+      "backdrop": "#26233a"
+    },
+    "window": {
+      "bg": "#191724",
+      "fg": "#e0def4"
+    },
+    "success": {
+      "bg": "#9ccfd8",
+      "fg": "#e0def4",
+      "color": "#9ccfd8"
+    },
+    "accent": {
+      "bg": "#c4a7e7",
+      "fg": "#191724",
+      "color": "#c4a7e7"
+    },
+    "destructive": {
+      "bg": "#eb6f92",
+      "fg": "#191724",
+      "color": "#eb6f92"
+    },
+    "warning_color": {
+      "bg": "#f6c177",
+      "fg": "#e0def4",
+      "color": "#f6c177"
+    },
+    "error_color": {
+      "bg": "#eb6f92",
+      "fg": "#e0def4",
+      "color": "#eb6f92"
+    }
+  }
+}

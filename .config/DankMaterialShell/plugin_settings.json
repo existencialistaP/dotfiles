@@ -1,0 +1,51 @@
+{
+  "commandRunner": {
+    "enabled": true,
+    "noTrigger": false,
+    "trigger": ">",
+    "history": [
+      "spotify_player",
+      "nvim"
+    ]
+  },
+  "powerUsagePlugin": {
+    "enabled": true,
+    "selectedPopout": "battery"
+  },
+  "webSearch": {
+    "enabled": true,
+    "defaultEngine": "duckduckgo",
+    "noTrigger": false,
+    "trigger": "?",
+    "searchEngines": []
+  },
+  "hyprlandSubmap": {
+    "enabled": false
+  },
+  "grimblast": {
+    "enabled": false
+  },
+  "dankBatteryAlerts": {
+    "enabled": true
+  },
+  "dankActions": {
+    "enabled": true
+  },
+  "linuxWallpaperEngine": {
+    "enabled": true,
+    "generateStaticWallpaper": false,
+    "monitorScenes": {
+      "eDP-1": "2815612712"
+    },
+    "sceneSettings": {
+      "2815612712": {
+        "fps": 45,
+        "scaling": "fill"
+      },
+      "2818626038": {
+        "fps": 42,
+        "silent": true
+      }
+    }
+  }
+}
