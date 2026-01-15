@@ -1,8 +1,8 @@
 # This file contains fish universal variable definitions.
 # VERSION: 3.0
-SETUVAR --export ANDROID_AVD_HOME:/home/pedro/\x2eandroid/avd
 SETUVAR --export ANDROID_HOME:/home/pedro/android\x2dsdk
 SETUVAR --export ANDROID_SDK_ROOT:/home/pedro/android\x2dsdk
+SETUVAR --export FLUTTER_HOME:/home/pedro/flutter
 SETUVAR --export JAVA_HOME:/usr/lib/jvm/java\x2d17\x2dopenjdk
 SETUVAR --export JDK_HOME:/usr/lib/jvm/java\x2d17\x2dopenjdk
 SETUVAR --export NVM_AUTO_USE:true
@@ -10,9 +10,9 @@ SETUVAR --export NVM_COMPLETION:true
 SETUVAR --export NVM_DIR:/home/pedro/\x2envm
 SETUVAR --export NVM_LAZY_LOAD:true
 SETUVAR --export OPENAI_API_KEY:sk\x2dproj\x2dnzwiEa1wmy4CYqSE\x2dDwLk3KWC9Z3iZTmoCyyc\x2dEkT3VT\x2d1AM_gl5Sv4zqjqx5_dgI5DaWzTweST3BlbkFJKxBD3WkLpOIcIBeXxJlkXXdUM0D\x2dBF56WQQzgRL0vauo0kVVZat4FRyNPsvcvX66hYx2RuaDwA
-SETUVAR --export --path PATH:/home/pedro/\x2envm/versions/node/v20\x2e19\x2e0/bin\x1e/home/pedro/\x2espicetify\x1e/home/pedro/android\x2dsdk/platform\x2dtools\x1e/home/pedro/android\x2dsdk/emulator\x1e/home/pedro/\x2ecargo/bin\x1e/opt/android\x2dsdk/platform\x2dtools\x1e/opt/android\x2dsdk/emulator\x1e/opt/android\x2dsdk/cmdline\x2dtools/latest/bin\x1e/usr/local/sbin\x1e/usr/local/bin\x1e/usr/bin\x1e/opt/android\x2dsdk/tools\x1e/opt/android\x2dsdk/tools/bin\x1e/var/lib/flatpak/exports/bin\x1e/usr/lib/jvm/default/bin\x1e/usr/bin/site_perl\x1e/usr/bin/vendor_perl\x1e/usr/bin/core_perl
+SETUVAR --export --path PATH:/usr/lib/jvm/java\x2d17\x2dopenjdk/bin\x1e/home/pedro/android\x2dsdk/cmdline\x2dtools/latest/bin\x1e/home/pedro/android\x2dsdk/platform\x2dtools\x1e/home/pedro/flutter/bin\x1e/usr/local/sbin\x1e/usr/local/bin\x1e/usr/bin\x1e/opt/android\x2dsdk/cmdline\x2dtools/latest/bin\x1e/var/lib/flatpak/exports/bin\x1e/usr/lib/jvm/default/bin\x1e/usr/bin/site_perl\x1e/usr/bin/vendor_perl\x1e/usr/bin/core_perl\x1e/home/pedro/\x2elocal/bin
 SETUVAR --export QT_QPA_PLATFORMTHEME:qt5ct
 SETUVAR --export STUDIO_JDK:/usr/lib/jvm/java\x2d17\x2dopenjdk
 SETUVAR --export STUDIO_JDK_17:/usr/lib/jvm/java\x2d17\x2dopenjdk
 SETUVAR __fish_initialized:4300
-SETUVAR fish_user_paths:/home/pedro/\x2espicetify\x1e/home/pedro/android\x2dsdk/platform\x2dtools\x1e/home/pedro/android\x2dsdk/emulator\x1e/home/pedro/\x2ecargo/bin\x1e/opt/android\x2dsdk/platform\x2dtools\x1e/opt/android\x2dsdk/emulator\x1e/opt/android\x2dsdk/cmdline\x2dtools/latest/bin
+SETUVAR fish_user_paths:/home/pedro/android\x2dsdk/cmdline\x2dtools/latest/bin\x1e/home/pedro/android\x2dsdk/platform\x2dtools\x1e/home/pedro/flutter/bin

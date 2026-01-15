@@ -4,11 +4,11 @@
   "matugenScheme": "scheme-rainbow",
   "runUserMatugenTemplates": true,
   "matugenTargetMonitor": "",
-  "popupTransparency": 0.51,
-  "dockTransparency": 0.74,
+  "popupTransparency": 0.75,
+  "dockTransparency": 0.85,
   "widgetBackgroundColor": "s",
   "widgetColorMode": "default",
-  "cornerRadius": 12,
+  "cornerRadius": 3,
   "use24HourClock": true,
   "showSeconds": false,
   "useFahrenheit": false,
@@ -90,11 +90,11 @@
       "width": 25
     }
   ],
-  "showWorkspaceIndex": true,
+  "showWorkspaceIndex": false,
   "showWorkspacePadding": false,
   "workspaceScrolling": false,
-  "showWorkspaceApps": true,
-  "maxWorkspaceIcons": 3,
+  "showWorkspaceApps": false,
+  "maxWorkspaceIcons": 0,
   "workspacesPerMonitor": true,
   "showOccupiedWorkspacesOnly": true,
   "dwlShowAllTags": false,
@@ -123,7 +123,7 @@
   "weatherEnabled": true,
   "networkPreference": "wifi",
   "vpnLastConnected": "",
-  "iconTheme": "BreezeX-RosePine-Linux",
+  "iconTheme": "Bibata-Modern-Amber",
   "launcherLogoMode": "os",
   "launcherLogoCustomPath": "",
   "launcherLogoColorOverride": "primary",
@@ -131,7 +131,7 @@
   "launcherLogoBrightness": 0.5,
   "launcherLogoContrast": 1,
   "launcherLogoSizeOffset": 0,
-  "fontFamily": "Inter Variable",
+  "fontFamily": "SF Pro",
   "monoFontFamily": "JetBrainsMono Nerd Font",
   "fontWeight": 400,
   "fontScale": 1,
@@ -177,8 +177,8 @@
   "dockGroupByApp": false,
   "dockOpenOnOverview": false,
   "dockPosition": 1,
-  "dockSpacing": 0,
-  "dockBottomGap": 27,
+  "dockSpacing": 8,
+  "dockBottomGap": 100,
   "dockMargin": 0,
   "dockIconSize": 24,
   "dockIndicatorStyle": "circle",
@@ -209,7 +209,7 @@
   "osdPowerProfileEnabled": true,
   "osdAudioOutputEnabled": true,
   "powerActionConfirm": true,
-  "powerActionHoldDuration": 0.5,
+  "powerActionHoldDuration": 0.25,
   "powerMenuActions": [
     "reboot",
     "logout",
@@ -269,8 +269,7 @@
       "centerWidgets": [
         {
           "id": "music",
-          "enabled": true,
-          "mediaSize": 1
+          "enabled": true
         },
         {
           "id": "clock",
@@ -282,6 +281,14 @@
         }
       ],
       "rightWidgets": [
+        {
+          "id": "colorPicker",
+          "enabled": true
+        },
+        {
+          "id": "dockerManager",
+          "enabled": true
+        },
         {
           "id": "notificationButton",
           "enabled": true
@@ -312,13 +319,13 @@
         }
       ],
       "spacing": 0,
-      "innerPadding": -4,
-      "bottomGap": 0,
-      "transparency": 0.6,
+      "innerPadding": 0,
+      "bottomGap": -4,
+      "transparency": 0,
       "widgetTransparency": 1,
       "squareCorners": true,
       "noBackground": true,
-      "gothCornersEnabled": true,
+      "gothCornersEnabled": false,
       "gothCornerRadiusOverride": true,
       "gothCornerRadiusValue": 18,
       "borderEnabled": false,
@@ -334,8 +341,8 @@
       "autoHideDelay": 250,
       "openOnOverview": false,
       "visible": true,
-      "popupGapsAuto": false,
-      "popupGapsManual": 8,
+      "popupGapsAuto": true,
+      "popupGapsManual": 4,
       "maximizeDetection": true
     }
   ],

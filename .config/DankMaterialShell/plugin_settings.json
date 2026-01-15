@@ -32,7 +32,7 @@
     "enabled": true
   },
   "linuxWallpaperEngine": {
-    "enabled": true,
+    "enabled": false,
     "generateStaticWallpaper": false,
     "monitorScenes": {
       "eDP-1": "2815612712"
@@ -47,5 +47,19 @@
         "silent": true
       }
     }
+  },
+  "dockerManager": {
+    "enabled": true,
+    "terminalApp": "kitty --hold",
+    "groupByCompose": false
+  },
+  "tailscale": {
+    "enabled": true
+  },
+  "dankDesktopWeather": {
+    "enabled": true
+  },
+  "displayManager": {
+    "enabled": false
   }
 }
