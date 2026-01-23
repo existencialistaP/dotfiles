@@ -1,0 +1,58 @@
+binds {
+    Super+A hotkey-overlay-title="App Launcher: Toggle" { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
+    Super+Alt+L hotkey-overlay-title="Lock Screen" { spawn "dms" "ipc" "call" "lock" "lock"; }
+    Super+Comma hotkey-overlay-title="Settings" { spawn "dms" "ipc" "call" "settings" "focusOrToggle"; }
+    Super+Delete hotkey-overlay-title="Power Menu" { spawn "dms" "ipc" "call" "powermenu" "toggle"; }
+    Super+N hotkey-overlay-title="Notifications: Toggle" { spawn "dms" "ipc" "call" "notifications" "toggle"; }
+    XF86AudioLowerVolume hotkey-overlay-title="Volume Down (5%)" { spawn "dms" "ipc" "call" "audio" "decrement" "5"; }
+    XF86AudioMute hotkey-overlay-title="Volume Mute Toggle" { spawn "dms" "ipc" "call" "audio" "mute"; }
+    XF86AudioPlay hotkey-overlay-title="Media: Play/Pause" { spawn "dms" "ipc" "call" "mpris" "playPause"; }
+    XF86AudioRaiseVolume hotkey-overlay-title="Volume Up" { spawn "dms" "ipc" "call" "audio" "increment" "5"; }
+    Super+0 { focus-workspace 10; }
+    Super+1 { focus-workspace 1; }
+    Super+2 { focus-workspace 2; }
+    Super+3 { focus-workspace 3; }
+    Super+4 { focus-workspace 4; }
+    Super+5 { focus-workspace 5; }
+    Super+6 { focus-workspace 6; }
+    Super+7 { focus-workspace 7; }
+    Super+8 { focus-workspace 8; }
+    Super+9 { focus-workspace 9; }
+    Super+Shift+0 { move-window-to-workspace 10; }
+    Super+Shift+1 { move-window-to-workspace 1; }
+    Super+Shift+2 { move-window-to-workspace 2; }
+    Super+Shift+3 { move-window-to-workspace 3; }
+    Super+Shift+4 { move-window-to-workspace 4; }
+    Super+Shift+5 { move-window-to-workspace 5; }
+    Super+Shift+6 { move-window-to-workspace 6; }
+    Super+Shift+7 { move-window-to-workspace 7; }
+    Super+Shift+8 { move-window-to-workspace 8; }
+    Super+Shift+9 { move-window-to-workspace 9; }
+    Super+Shift+J hotkey-overlay-title="Move Column to Workspace Down" { move-column-to-workspace-down; }
+    Super+Shift+K hotkey-overlay-title="Move Column to Workspace Up" { move-column-to-workspace-up; }
+    MOD+Left { set-column-width "-10%"; }
+    MOD+Right { set-column-width "+10%"; }
+    MOD+SHIFT+Left { set-window-height "-10%"; }
+    MOD+SHIFT+Right { set-window-height "+10%"; }
+    Super+C hotkey-overlay-title="Center Column" { center-column; }
+    Super+Down { focus-window-down; }
+    Super+H hotkey-overlay-title="Focus Left" { focus-column-left; }
+    Super+J hotkey-overlay-title="Focus Down" { focus-window-down; }
+    Super+K hotkey-overlay-title="Focus Up" { focus-window-up; }
+    Super+L hotkey-overlay-title="Focus Right" { focus-column-right; }
+    Super+Left hotkey-overlay-title="Toggle Tabbed" { toggle-column-tabbed-display; }
+    Super+M hotkey-overlay-title="Maximize Column" { maximize-column; }
+    Super+Q hotkey-overlay-title="Close Window" { close-window; }
+    Super+R hotkey-overlay-title="Fullscreen" { fullscreen-window; }
+    Super+Right hotkey-overlay-title="Cycle Column Width" { switch-preset-column-width; }
+    Super+Shift+H hotkey-overlay-title="Move Column Left" { move-column-left; }
+    Super+Shift+L hotkey-overlay-title="Move Column Right" { move-column-right; }
+    Super+Up { focus-window-up; }
+    Super+W { toggle-window-floating; }
+    Super+P hotkey-overlay-title="Screenshot Screen" { screenshot-screen; }
+    Super+Shift+P hotkey-overlay-title="Screenshot (Interactive)" { screenshot; }
+    Super+E hotkey-overlay-title="File Manager" { spawn "nautilus"; }
+    Super+F hotkey-overlay-title="Browser" { spawn "zen-browser"; }
+    Super+T hotkey-overlay-title="Terminal" { spawn "kitty"; }
+    Super+Tab hotkey-overlay-title="Toggle Overview" { toggle-overview; }
+}

@@ -471,3 +471,14 @@ function fish_greeting
 end
 
 set -x EDITOR /usr/bin/nvim
+zoxide init fish | source
+
+# Flutter
+set -gx FLUTTER_HOME $HOME/flutter
+set -gx ANDROID_HOME $HOME/android-sdk
+set -gx ANDROID_SDK_ROOT $HOME/android-sdk
+
+# PATH
+fish_add_path $FLUTTER_HOME/bin
+fish_add_path $ANDROID_HOME/platform-tools
+fish_add_path $ANDROID_HOME/cmdline-tools/latest/bin
