@@ -8,7 +8,7 @@ overview {
 
 animations {
     on
-    slowdown 1.0
+    slowdown 1.5
 }
 
 layout {
@@ -16,9 +16,10 @@ layout {
     on
     }
 
-    gaps 8
+
+    background-color "transparent"
     default-column-display "normal"
-    center-focused-column "never"
+    center-focused-column "always"
     // empty-workspace-above-first
 
     struts {
@@ -78,7 +79,7 @@ input {
         natural-scroll
         drag false
         // drag-lock
-        disabled-on-external-mouse
+        // disabled-on-external-mouse
         // left-handed
         click-method "button-areas"
         scroll-method "two-finger"

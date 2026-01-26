@@ -24,6 +24,32 @@
       "bg": "#1f1d2e",
       "fg": "#e0def4",
       "shade": "#1f1d2e"
+{
+  "dark": {
+    "name": "Rose Pine Custom",
+    "primary": "#c4a7e7",
+    "primaryText": "#191724",
+    "primaryContainer": "#c4a7e7",
+    "secondary": "#f6c177",
+    "surface": "#1f1d2e",
+    "surfaceText": "#e0def4",
+    "surfaceVariant": "#26233a",
+    "surfaceVariantText": "#e0def4",
+    "surfaceTint": "#c4a7e7",
+    "background": "#191724",
+    "backgroundText": "#e0def4",
+    "outline": "#9ccfd8",
+    "surfaceContainer": "#1f1d2e",
+    "surfaceContainerHigh": "#26233a",
+    "surfaceContainerHighest": "#26233a",
+    "error": "#eb6f92",
+    "warning": "#f6c177",
+    "info": "#9ccfd8",
+    "matugen_type": "scheme-expressive",
+    "card": {
+      "bg": "#1f1d2e",
+      "fg": "#e0def4",
+      "shade": "#1f1d2e"
     },
     "headerbar": {
       "bg": "#191724",
@@ -70,4 +96,137 @@
       "color": "#eb6f92"
     }
   }
+}
+    },
+    "headerbar": {
+      "bg": "#191724",
+      "fg": "#e0def4",
+      "backdrop": "#191724",
+      "shade": "#191724"
+    },
+    "popover": {
+      "bg": "#26233a",
+      "fg": "#e0def4"
+    },
+    "sidebar": {
+      "bg": "#26233a",
+      "fg": "#e0def4",
+      "backdrop": "#26233a"
+    },
+    "window": {
+      "bg": "#191724",
+      "fg": "#e0def4"
+    },
+    "success": {
+      "bg": "#9ccfd8",
+      "fg": "#e0def4",
+      "color": "#9ccfd8"
+    },
+    "accent": {
+      "bg": "#c4a7e7",
+      "fg": "#191724",
+      "color": "#c4a7e7"
+    },
+    "destructive": {
+      "bg": "#eb6f92",
+      "fg": "#191724",
+      "color": "#eb6f92"
+    },
+    "warning_color": {
+      "bg": "#f6c177",
+      "fg": "#e0def4",
+      "color": "#f6c177"
+    },
+    "error_color": {
+      "bg": "#eb6f92",
+      "fg": "#e0def4",
+      "color": "#eb6f92"
+    }
+  },
+
+{
+  "light": {
+    "name": "Rose Pine Dawn Custom",
+    // primárias
+    "primary": "#907aa9",           // Iris Dawn (mais suave pra primary)
+    "primaryText": "#575279",       // texto principal escuro
+    "primaryContainer": "#dfdad9",
+
+    // secundárias e superfície
+    "secondary": "#ea9d34",         // gold Dawn
+    "surface": "#fffaf3",           // base superfícies claras
+    "surfaceText": "#575279",       // texto nas superfícies
+    "surfaceVariant": "#f2e9e1",
+    "surfaceVariantText": "#575279",
+    "surfaceTint": "#907aa9",
+
+    // fundo geral
+    "background": "#faf4ed",
+    "backgroundText": "#575279",
+
+    // contornos / outline
+    "outline": "#9893a5",           // muted Dawn
+    "surfaceContainer": "#f2e9e1",
+    "surfaceContainerHigh": "#dfdad9",
+    "surfaceContainerHighest": "#cecacd",
+
+    // estados
+    "error": "#b4637a",              // Love Dawn
+    "warning": "#ea9d34",
+    "info": "#56949f",               // Foam Dawn
+    "matugen_type": "scheme-expressive",
+
+    // cards, barras e afins
+    "card": {
+      "bg": "#fffaf3",
+      "fg": "#575279",
+      "shade": "#f2e9e1"
+    },
+    "headerbar": {
+      "bg": "#fffaf3",
+      "fg": "#575279",
+      "backdrop": "#faf4ed",
+      "shade": "#dfdad9"
+    },
+    "popover": {
+      "bg": "#f2e9e1",
+      "fg": "#575279"
+    },
+    "sidebar": {
+      "bg": "#f2e9e1",
+      "fg": "#575279",
+      "backdrop": "#faf4ed"
+    },
+    "window": {
+      "bg": "#faf4ed",
+      "fg": "#575279"
+    },
+
+    "success": {
+      "bg": "#56949f",
+      "fg": "#faf4ed",
+      "color": "#56949f"
+    },
+    "accent": {
+      "bg": "#907aa9",
+      "fg": "#faf4ed",
+      "color": "#907aa9"
+    },
+    "destructive": {
+      "bg": "#b4637a",
+      "fg": "#faf4ed",
+      "color": "#b4637a"
+    },
+    "warning_color": {
+      "bg": "#ea9d34",
+      "fg": "#575279",
+      "color": "#ea9d34"
+    },
+    "error_color": {
+      "bg": "#b4637a",
+      "fg": "#faf4ed",
+      "color": "#b4637a"
+    }
+  }
+}
 }

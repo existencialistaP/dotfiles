@@ -5,15 +5,42 @@ include "windowsrule.kdl"
 include "animations.kdl"
 
 output "eDP-1" {
-    mode "1920x1080@150.030"
     scale 1.25
-    // variable-refresh-rate // on-demand=true
+    variable-refresh-rate // on-demand=true
     focus-at-startup
-    backdrop-color "#001100"
+  }
+
+
+input {
+   trackpoint {
+     // off
+        // natural-scroll
+        accel-speed -0.1
+        accel-profile "flat"
+ 
+        scroll-method "on-button-down"
+        scroll-button 273
+        // scroll-button-lock
+        // left-handed
+        // middle-emulation
+    }
   }
 
 prefer-no-csd
 
 include "basicsettings.kdl" // Added by niri-settings
 
-include "keybinds.kdl" // Added by niri-settings
+
+
+include "dms/cursor.kdl"
+
+include "env.kdl"
+
+include "dms/layout.kdl"
+
+include "dms/outputs.kdl"
+
+layer-rule {
+    match namespace="^quickshell$"
+    place-within-backdrop true
+}

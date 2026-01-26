@@ -61,5 +61,8 @@
   },
   "displayManager": {
     "enabled": false
+  },
+  "dmsLenovoBatterySettings": {
+    "enabled": true
   }
 }

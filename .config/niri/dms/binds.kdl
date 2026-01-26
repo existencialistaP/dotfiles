@@ -4,11 +4,26 @@ binds {
     Super+Comma hotkey-overlay-title="Settings" { spawn "dms" "ipc" "call" "settings" "focusOrToggle"; }
     Super+Delete hotkey-overlay-title="Power Menu" { spawn "dms" "ipc" "call" "powermenu" "toggle"; }
     Super+N hotkey-overlay-title="Notifications: Toggle" { spawn "dms" "ipc" "call" "notifications" "toggle"; }
-    XF86AudioLowerVolume hotkey-overlay-title="Volume Down (5%)" { spawn "dms" "ipc" "call" "audio" "decrement" "5"; }
-    XF86AudioMute hotkey-overlay-title="Volume Mute Toggle" { spawn "dms" "ipc" "call" "audio" "mute"; }
-    XF86AudioPlay hotkey-overlay-title="Media: Play/Pause" { spawn "dms" "ipc" "call" "mpris" "playPause"; }
-    XF86AudioRaiseVolume hotkey-overlay-title="Volume Up" { spawn "dms" "ipc" "call" "audio" "increment" "5"; }
-    Super+0 { focus-workspace 10; }
+    XF86AudioRaiseVolume allow-when-locked=true {
+        spawn "dms" "ipc" "call" "audio" "increment" "3";
+    }
+    XF86AudioLowerVolume allow-when-locked=true {
+        spawn "dms" "ipc" "call" "audio" "decrement" "3";
+    }
+    XF86AudioMute allow-when-locked=true {
+        spawn "dms" "ipc" "call" "audio" "mute";
+    }
+
+    // Brightness Controls
+    XF86MonBrightnessUp allow-when-locked=true {
+       spawn "dms" "ipc" "call" "brightness" "increment" "5" "";
+    }
+    XF86MonBrightnessDown allow-when-locked=true {
+       spawn "dms" "ipc" "call" "brightness" "decrement" "5" "";
+    }
+
+    // Super+D { workspace new; }
+ Super+0 { focus-workspace 10; }
     Super+1 { focus-workspace 1; }
     Super+2 { focus-workspace 2; }
     Super+3 { focus-workspace 3; }
@@ -52,7 +67,7 @@ binds {
     Super+P hotkey-overlay-title="Screenshot Screen" { screenshot-screen; }
     Super+Shift+P hotkey-overlay-title="Screenshot (Interactive)" { screenshot; }
     Super+E hotkey-overlay-title="File Manager" { spawn "nautilus"; }
-    Super+F hotkey-overlay-title="Browser" { spawn "zen-browser"; }
+    Super+F hotkey-overlay-title="Browser" { spawn "firefox"; }
     Super+T hotkey-overlay-title="Terminal" { spawn "kitty"; }
     Super+Tab hotkey-overlay-title="Toggle Overview" { toggle-overview; }
 }
