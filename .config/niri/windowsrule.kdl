@@ -78,7 +78,7 @@ window-rule {
 
 window-rule {
     default-column-width { proportion 0.75; }
-    geometry-corner-radius 12
+    geometry-corner-radius 0
     clip-to-geometry true
 }
 
