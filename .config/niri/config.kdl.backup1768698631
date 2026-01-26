@@ -1,0 +1,20 @@
+include "basicsettings.kdl"
+include "dms/binds.kdl"
+include "dms/layout.kdl"
+include "windowsrule.kdl"
+include "animations.kdl"
+
+output "eDP-1" {
+    mode "1920x1080@150.030"
+    scale 1.25
+    // variable-refresh-rate // on-demand=true
+    focus-at-startup
+    backdrop-color "#001100"
+  }
+
+prefer-no-csd
+
+include "basicsettings.kdl" // Added by niri-settings
+
+include "keybinds.kdl" // Added by niri-settings
+
